@@ -1,0 +1,19 @@
+name: WipeDown
+options:
+  bundleIdPrefix: com.example
+targets:
+  WipeDown:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - WipeDown
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: WipeDown/WipeDown.entitlements
+        # Required to use Event Taps and Accessibility
+        CODE_SIGN_IDENTITY: "-"
